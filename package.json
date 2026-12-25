@@ -1,0 +1,17 @@
+{
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "vite preview"
+    },
+    "devDependencies": {
+        "axios": "^1.8",
+        "laravel-echo": "^2.0",
+        "laravel-vite-plugin": "^2.0",
+        "pusher-js": "^8.4",
+        "sass": "^1.80",
+        "vite": "^7.0"
+    }
+}

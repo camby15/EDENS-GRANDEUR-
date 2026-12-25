@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css?family=Nunito');
+
+:root {
+    --shop-bg: #f8fafc;
+}
+
+body {
+    background-color: var(--shop-bg);
+    font-family: 'Nunito', sans-serif;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
