@@ -2,7 +2,7 @@
 <html lang="en">
 
 <head>
-  <title>Ecommerce Laravel - Login Panel</title>
+  <title>Edens Grandeur - Login Panel</title>
   @include('backend.layouts.head')
 
 </head>
@@ -74,7 +74,6 @@
         </div>
 
       </div>
-<!-- Visit 'codeastro' for more projects -->
     </div>
 
   </div>

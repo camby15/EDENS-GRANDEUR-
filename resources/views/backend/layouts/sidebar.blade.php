@@ -5,7 +5,7 @@
       <div class="sidebar-brand-icon rotate-n-15">
         <i class="fas fa-cart-arrow-down"></i>
       </div>
-      <div class="sidebar-brand-text mx-3">Admin</div>
+      <div class="sidebar-brand-text mx-3">Edens Grandeur</div>
     </a>
 
     <!-- Divider -->
@@ -27,7 +27,6 @@
     </div>
 
     <!-- Nav Item - Pages Collapse Menu -->
-    <!-- Visit 'codeastro' for more projects -->
     <!-- Nav Item - Charts -->
     <li class="nav-item">
         <a class="nav-link" href="{{route('file-manager')}}">
@@ -131,7 +130,6 @@
     
 
     <!-- Divider -->
-    <!-- Visit 'codeastro' for more projects -->
     <hr class="sidebar-divider">
 
     <!-- Heading -->

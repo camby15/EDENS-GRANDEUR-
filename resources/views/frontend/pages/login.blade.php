@@ -1,6 +1,6 @@
 @extends('frontend.layouts.master')
 
-@section('title','Ecommerce Laravel || Login Page')
+@section('title','Edens Grandeur || Login Page')
 
 @section('main-content')
     <!-- Breadcrumbs -->

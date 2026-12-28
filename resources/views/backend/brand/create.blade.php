@@ -1,5 +1,5 @@
 @extends('backend.layouts.master')
-@section('title','Ecommerce Laravel || Brand Create')
+@section('title','Edens Grandeur || Brand Create')
 @section('main-content')
 
 <div class="card">
