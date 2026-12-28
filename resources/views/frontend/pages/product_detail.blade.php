@@ -14,7 +14,7 @@
 	<meta property="og:image" content="{{$product_detail->photo}}">
 	<meta property="og:description" content="{{$product_detail->description}}">
 @endsection
-@section('title','Ecommerce Laravel || PRODUCT DETAIL')
+@section('title','Edens Grandeur || PRODUCT DETAIL')
 @section('main-content')
 
 		<!-- Breadcrumbs -->
@@ -152,7 +152,6 @@
 
 											</div>
 											<!--/ End Product Buy -->
-											<!-- Visit 'codeastro' for more projects -->
 										</div>
 									</div>
 								</div>
@@ -303,7 +302,6 @@
 					</div>
 		</section>
 		<!--/ End Shop Single -->
-		<!-- Visit 'codeastro' for more projects -->
 		<!-- Start Most Popular -->
 	<div class="product-area most-popular related-product section">
         <div class="container">

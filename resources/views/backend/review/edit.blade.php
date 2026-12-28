@@ -28,8 +28,7 @@
       <button type="submit" class="btn btn-primary">Update</button>
     </form>
   </div>
-</div><!-- Visit 'codeastro' for more projects -->
-@endsection
+</div>@endsection
 
 @push('styles')
 <style>

@@ -1,0 +1,79 @@
+# Dependencies
+/vendor
+/vendor/
+/node_modules
+/node_modules/
+
+# Environment and secrets
+.env
+/.env
+.env.*
+!.env.example
+.env-uat
+.env-production
+.env.backup
+auth.json
+/storage/*.key
+
+# Laravel
+/public/build
+/public/hot
+/public/storage
+/storage/app/*
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/testing/*
+/storage/framework/views/*
+/storage/logs/*
+/bootstrap/cache/*.php
+!/storage/app/.gitignore
+!/storage/app/public/
+!/storage/app/public/.gitignore
+!/storage/framework/cache/.gitignore
+!/storage/framework/cache/data/
+!/storage/framework/cache/data/.gitignore
+!/storage/framework/sessions/.gitignore
+!/storage/framework/testing/.gitignore
+!/storage/framework/views/.gitignore
+!/storage/logs/.gitignore
+
+# Laravel Telescope
+/storage/framework/testing/*
+!/storage/framework/testing/.gitignore
+
+# PHPUnit / tooling
+/.phpunit
+.phpunit.result.cache
+/.phpunit.cache
+.phpactor.json
+.vite
+
+# Docker
+/.docker/pgdata
+/.docker/db_data
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Homestead
+Homestead.json
+Homestead.yaml
+
+# Editors and OS files
+/.fleet
+/.idea
+/.idea/
+/.vscode
+/.vscode/
+/.cursor/plans/
+.DS_Store
+Thumbs.db
+.flow.txt
+
+# Deploy script
+deploy.sh
+
+# Local project notes
+01 LOGIN DETAILS & PROJECT INFO.txt

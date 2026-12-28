@@ -1,12 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	@include('frontend.layouts.head')	
+	@include('frontend.layouts.head')
 </head>
-<body class="js shop-ui">
-	
-	<!-- Preloader -->
-	<div class="preloader">
+<body class="js fm-store @yield('body-class')">
+
+	<div class="preloader" aria-hidden="true">
 		<div class="preloader-inner">
 			<div class="preloader-icon">
 				<span></span>
@@ -14,15 +13,17 @@
 			</div>
 		</div>
 	</div>
-	<!-- End Preloader -->
-	
+	<script>
+		window.addEventListener('DOMContentLoaded', function () {
+			var el = document.querySelector('.preloader');
+			if (el) { el.style.display = 'none'; }
+			document.body.classList.remove('no-scroll');
+		});
+	</script>
+
 	@include('frontend.layouts.notification')
-	<!-- Header -->
 	@include('frontend.layouts.header')
-	<!--/ End Header -->
-	@include('frontend.partials.trust-strip')
 	@yield('main-content')
-	
 	@include('frontend.layouts.footer')
 
 </body>

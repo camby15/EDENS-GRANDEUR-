@@ -1,5 +1,5 @@
 @extends('backend.layouts.master')
-@section('title','Ecommerce Laravel || Banner Edit')
+@section('title','Edens Grandeur || Banner Edit')
 @section('main-content')
 
 <div class="card">
@@ -55,8 +55,7 @@
         </div>
       </form>
     </div>
-</div><!-- Visit 'codeastro' for more projects -->
-
+</div>
 @endsection
 
 @push('styles')

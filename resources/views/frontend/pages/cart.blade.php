@@ -1,5 +1,5 @@
 @extends('frontend.layouts.master')
-@section('title','Cart Page')
+@section('title','Edens Grandeur || Cart')
 @section('main-content')
 	<!-- Breadcrumbs -->
 	<div class="breadcrumbs">
