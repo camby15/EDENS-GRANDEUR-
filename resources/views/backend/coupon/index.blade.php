@@ -41,7 +41,7 @@
                     </td>
                     <td>
                         @if($coupon->type=='fixed')
-                            ${{number_format($coupon->value,2)}}
+                            {{ Helper::currency() }}{{number_format($coupon->value,2)}}
                         @else
                             {{$coupon->value}}%
                         @endif</td>

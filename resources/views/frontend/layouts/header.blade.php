@@ -57,14 +57,14 @@
                                                 <a href="{{route('wishlist-delete',$data->id)}}" class="remove" title="Remove this item"><i class="fa fa-remove"></i></a>
                                                 <a class="cart-img" href="{{route('product-detail',$data->product->slug)}}"><img src="{{ $photo[0] }}" alt="{{ $data->product->title }}"></a>
                                                 <h4><a href="{{route('product-detail',$data->product->slug)}}">{{$data->product->title}}</a></h4>
-                                                <p class="quantity"><span class="amount">${{number_format((float) $data->price, 2)}}</span></p>
+                                                <p class="quantity"><span class="amount">{{ Helper::currency() }}{{number_format((float) $data->price, 2)}}</span></p>
                                             </li>
                                         @endforeach
                                     </ul>
                                     <div class="bottom">
                                         <div class="total">
                                             <span>Total</span>
-                                            <span class="total-amount">${{number_format(Helper::totalWishlistPrice(), 2)}}</span>
+                                            <span class="total-amount">{{ Helper::currency() }}{{number_format(Helper::totalWishlistPrice(), 2)}}</span>
                                         </div>
                                         <a href="{{route('cart')}}" class="btn animate">Cart</a>
                                     </div>
@@ -104,14 +104,14 @@
                                         <a href="{{route('cart-delete',$data->id)}}" class="remove" title="Remove this item"><i class="fa fa-remove"></i></a>
                                         <a class="cart-img" href="{{ route('product-detail', $data->product->slug) }}"><img src="{{ $photo[0] }}" alt="{{ $data->product->title }}"></a>
                                         <h4><a href="{{ route('product-detail', $data->product->slug) }}">{{ $data->product->title }}</a></h4>
-                                        <p class="quantity">{{$data->quantity}} × <span class="amount">${{number_format((float) $data->price, 2)}}</span></p>
+                                        <p class="quantity">{{$data->quantity}} × <span class="amount">{{ Helper::currency() }}{{number_format((float) $data->price, 2)}}</span></p>
                                     </li>
                                 @endforeach
                             </ul>
                             <div class="bottom">
                                 <div class="total">
                                     <span>Total</span>
-                                    <span class="total-amount">${{number_format(Helper::totalCartPrice(),2)}}</span>
+                                    <span class="total-amount">{{ Helper::currency() }}{{number_format(Helper::totalCartPrice(),2)}}</span>
                                 </div>
                                 <a href="{{route('checkout')}}" class="btn animate">{{ auth()->check() ? 'Checkout' : 'Login to checkout' }}</a>
                             </div>

@@ -11,8 +11,8 @@
 				<div class="col-12">
 					<div class="bread-inner">
 						<ul class="bread-list">
-							<li><a href="index1.html">Home<i class="ti-arrow-right"></i></a></li>
-							<li class="active"><a href="blog-single.html">About Us</a></li>
+							<li><a href="{{ route('home') }}">Home<i class="ti-arrow-right"></i></a></li>
+							<li class="active"><a href="{{ route('about-us') }}">About Us</a></li>
 						</ul>
 					</div>
 				</div>
@@ -40,10 +40,7 @@
 					</div>
 					<div class="col-lg-6 col-12">
 						<div class="about-img overlay">
-							<div class="button">
-								<a href="https://www.youtube.com/watch?v=7edcgCdiHVU" class="video video-popup mfp-iframe"><i class="fa fa-play"></i></a>
-							</div>
-							<img src="@foreach($settings as $data) {{$data->photo}} @endforeach" alt="@foreach($settings as $data) {{$data->photo}} @endforeach">
+							<img src="@foreach($settings as $data) {{$data->photo}} @endforeach" alt="Edens Grandeur">
 						</div>
 					</div>
 				</div>
@@ -61,7 +58,7 @@
 					<div class="single-service">
 						<i class="ti-rocket"></i>
 						<h4>Free Shipping</h4>
-						<p>Orders over $100</p>
+						<p>Orders over GH₵100</p>
 					</div>
 					<!-- End Single Service -->
 				</div>

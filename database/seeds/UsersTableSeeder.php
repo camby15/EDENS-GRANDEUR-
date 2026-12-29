@@ -15,14 +15,14 @@ class UsersTableSeeder extends Seeder
             array(
                 'name'=>'Edens Grandeur',
                 'email'=>'admin@mail.com',
-                'password'=>Hash::make('codeastro.com'),
+                'password'=>Hash::make('basketball'),
                 'role'=>'admin',
                 'status'=>'active'
             ),
             array(
                 'name'=>'Customer A',
                 'email'=>'customer@mail.com',
-                'password'=>Hash::make('codeastro.com'),
+                'password'=>Hash::make('basketball'),
                 'role'=>'user',
                 'status'=>'active'
             ),
