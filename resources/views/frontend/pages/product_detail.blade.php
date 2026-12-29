@@ -72,7 +72,7 @@
                                                 @php 
                                                     $after_discount=($product_detail->price-(($product_detail->price*$product_detail->discount)/100));
                                                 @endphp
-												<p class="price"><span class="discount">${{number_format($after_discount,2)}}</span><s>${{number_format($product_detail->price,2)}}</s> </p>
+												<p class="price"><span class="discount">{{ Helper::currency() }}{{number_format($after_discount,2)}}</span><s>{{ Helper::currency() }}{{number_format($product_detail->price,2)}}</s> </p>
 												<p class="description">{!!($product_detail->summary)!!}</p>
 											</div>
 											<!--/ End Description -->
@@ -379,7 +379,7 @@
                                     <span><i class="fa fa-check-circle-o"></i> in stock</span>
                                 </div>
                             </div>
-                            <h3>$29.00</h3>
+                            <h3>GH₵29.00</h3>
                             <div class="quickview-peragraph">
                                 <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia iste laborum ad impedit pariatur esse optio tempora sint ullam autem deleniti nam in quos qui nemo ipsum numquam.</p>
                             </div>
@@ -446,55 +446,6 @@
 <!-- Modal end -->
 
 @endsection
-@push('styles')
-	<style>
-		/* Rating */
-		.rating_box {
-		display: inline-flex;
-		}
-
-		.star-rating {
-		font-size: 0;
-		padding-left: 10px;
-		padding-right: 10px;
-		}
-
-		.star-rating__wrap {
-		display: inline-block;
-		font-size: 1rem;
-		}
-
-		.star-rating__wrap:after {
-		content: "";
-		display: table;
-		clear: both;
-		}
-
-		.star-rating__ico {
-		float: right;
-		padding-left: 2px;
-		cursor: pointer;
-		color: #F7941D;
-		font-size: 16px;
-		margin-top: 5px;
-		}
-
-		.star-rating__ico:last-child {
-		padding-left: 0;
-		}
-
-		.star-rating__input {
-		display: none;
-		}
-
-		.star-rating__ico:hover:before,
-		.star-rating__ico:hover ~ .star-rating__ico:before,
-		.star-rating__input:checked ~ .star-rating__ico:before {
-		content: "\F005";
-		}
-
-	</style>
-@endpush
 @push('scripts')
 <script src="https://cdnjs.cloudflare.com/ajax/libs/sweetalert/2.1.2/sweetalert.min.js"></script>
 

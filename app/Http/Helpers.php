@@ -196,6 +196,21 @@ class Helper{
         }
         return $price - (($price * $discount) / 100);
     }
+
+    public static function currency()
+    {
+        return 'GH₵';
+    }
+
+    public static function base_currency()
+    {
+        return self::currency();
+    }
+
+    public static function money($amount, $decimals = 2)
+    {
+        return self::currency().number_format((float) $amount, $decimals);
+    }
 }
 
 ?>

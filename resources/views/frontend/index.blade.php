@@ -38,12 +38,12 @@
     <div class="container-fluid">
         <div class="row">
             @php
-            $category_lists = $category_lists ?? DB::table('categories')->where('status','active')->where('is_parent',1)->limit(3)->get();
+            $category_lists = $category_lists ?? DB::table('categories')->where('status','active')->where('is_parent',1)->orderBy('title')->get();
             @endphp
             @if($category_lists)
                 @foreach($category_lists as $cat)
                     @if($cat->is_parent==1)
-                        <div class="col-lg-4 col-md-6 col-12">
+                        <div class="col-lg-3 col-md-6 col-12">
                             <a class="single-banner" href="{{ route('product-cat', $cat->slug) }}">
                                 <span class="banner-media">
                                     @if($cat->photo)
@@ -199,7 +199,7 @@
                                     <div class="content">
                                         <h4 class="title"><a href="{{route('product-detail',$product->slug)}}">{{$product->title}}</a></h4>
                                         @php $latestSale = Helper::salePrice($product->price, $product->discount); @endphp
-                                        <p class="price with-discount">${{ number_format($latestSale, 2) }}@if($product->discount > 0) · {{ rtrim(rtrim(number_format($product->discount, 2), '0'), '.') }}% OFF @endif</p>
+                                        <p class="price with-discount">{{ Helper::currency() }}{{ number_format($latestSale, 2) }}@if($product->discount > 0) · {{ rtrim(rtrim(number_format($product->discount, 2), '0'), '.') }}% OFF @endif</p>
                                     </div>
                                 </div>
                                 </div>
@@ -248,7 +248,7 @@
                 <div class="single-service">
                     <i class="ti-rocket"></i>
                     <h4>Free shipping</h4>
-                    <p>Orders over $100</p>
+                    <p>Orders over GH₵100</p>
                 </div>
             </div>
             <div class="col-lg-3 col-md-6 col-12">
@@ -333,7 +333,7 @@
                                         @php
                                             $after_discount=($product->price-($product->price*$product->discount)/100);
                                         @endphp
-                                        <h3>@if((float) $product->discount > 0)<small><del class="text-muted">${{number_format($product->price,2)}}</del></small> @endif ${{number_format($after_discount,2)}}</h3>
+                                        <h3>@if((float) $product->discount > 0)<small><del class="text-muted">{{ Helper::currency() }}{{number_format($product->price,2)}}</del></small> @endif {{ Helper::currency() }}{{number_format($after_discount,2)}}</h3>
                                         <div class="quickview-peragraph">
                                             <p>{!! html_entity_decode($product->summary) !!}</p>
                                         </div>

@@ -39,9 +39,9 @@
     <div class="product-content">
         <h3><a href="{{ route('product-detail', $product->slug) }}">{{ $product->title }}</a></h3>
         <div class="product-price">
-            <span>${{ number_format($salePrice, 2) }}</span>
+            <span>{{ Helper::currency() }}{{ number_format($salePrice, 2) }}</span>
             @if($discount > 0)
-                <del class="u-pad-left-4">${{ number_format($price, 2) }}</del>
+                <del class="u-pad-left-4">{{ Helper::currency() }}{{ number_format($price, 2) }}</del>
             @endif
         </div>
     </div>

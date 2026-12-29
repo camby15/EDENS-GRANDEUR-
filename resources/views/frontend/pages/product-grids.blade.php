@@ -10,8 +10,8 @@
                 <div class="col-12">
                     <div class="bread-inner">
                         <ul class="bread-list">
-                            <li><a href="index1.html">Home<i class="ti-arrow-right"></i></a></li>
-                            <li class="active"><a href="blog-single.html">Shop Grid</a></li>
+                            <li><a href="{{ route('home') }}">Home<i class="ti-arrow-right"></i></a></li>
+                            <li class="active"><a href="{{ route('product-grids') }}">Shop Grid</a></li>
                         </ul>
                     </div>
                 </div>
@@ -102,7 +102,7 @@
                                                 @php
                                                     $org=($product->price-($product->price*$product->discount)/100);
                                                 @endphp
-                                                <p class="price"><del class="text-muted">${{number_format($product->price,2)}}</del>   ${{number_format($org,2)}}  </p>
+                                                <p class="price"><del class="text-muted">{{ Helper::currency() }}{{number_format($product->price,2)}}</del>   {{ Helper::currency() }}{{number_format($org,2)}}  </p>
 
                                             </div>
                                         </div>
@@ -255,7 +255,7 @@
                                             @php
                                                 $after_discount=($product->price-($product->price*$product->discount)/100);
                                             @endphp
-                                            <h3><small><del class="text-muted">${{number_format($product->price,2)}}</del></small>    ${{number_format($after_discount,2)}}  </h3>
+                                            <h3><small><del class="text-muted">{{ Helper::currency() }}{{number_format($product->price,2)}}</del></small>    {{ Helper::currency() }}{{number_format($after_discount,2)}}  </h3>
                                             <div class="quickview-peragraph">
                                                 <p>{!! html_entity_decode($product->summary) !!}</p>
                                             </div>
@@ -338,21 +338,6 @@
     <!-- Modal end -->
 
 @endsection
-@push('styles')
-<style>
-    .pagination{
-        display:inline-flex;
-    }
-    .filter_button{
-        /* height:20px; */
-        text-align: center;
-        background:#F7941D;
-        padding:8px 16px;
-        margin-top:10px;
-        color: white;
-    }
-</style>
-@endpush
 @push('scripts')
     <script src="https://cdnjs.cloudflare.com/ajax/libs/sweetalert/2.1.2/sweetalert.min.js"></script>
     {{-- <script>

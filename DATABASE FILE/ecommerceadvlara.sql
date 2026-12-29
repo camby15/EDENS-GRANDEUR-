@@ -161,7 +161,7 @@ CREATE TABLE IF NOT EXISTS `coupons` (
 INSERT INTO `coupons` (`id`, `code`, `type`, `value`, `status`, `created_at`, `updated_at`) VALUES
 (1, 'LKPL690', 'fixed', '30.00', 'inactive', NULL, '2023-11-27 18:40:23'),
 (2, '111111', 'percent', '10.00', 'active', NULL, NULL),
-(6, 'CODEASTRO10', 'percent', '10.00', 'active', '2023-11-27 18:39:49', '2023-11-27 18:39:49');
+(6, 'EDENS10', 'percent', '10.00', 'active', '2023-11-27 18:39:49', '2023-11-27 18:39:49');
 
 -- --------------------------------------------------------
 

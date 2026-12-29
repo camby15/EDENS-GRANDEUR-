@@ -119,7 +119,7 @@
                     <td>{{$order->first_name}} {{$order->last_name}}</td>
                     <td>{{$order->email}}</td>
                     <td>{{$order->quantity}}</td>
-                    <td>${{number_format($order->total_amount,2)}}</td>
+                    <td>{{ Helper::currency() }}{{number_format($order->total_amount,2)}}</td>
                     <td>
                         @if($order->status=='new')
                           <span class="badge badge-primary">NEW</span>
@@ -246,9 +246,9 @@ var myLineChart = new Chart(ctx, {
         ticks: {
           maxTicksLimit: 5,
           padding: 10,
-          // Include a dollar sign in the ticks
+          // Show Ghana cedis on the ticks
           callback: function(value, index, values) {
-            return '$' + number_format(value);
+            return 'GH₵' + number_format(value);
           }
         },
         gridLines: {
