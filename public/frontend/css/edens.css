@@ -27093,7 +27093,7 @@ body.fm-store {
 .fm-footer__grid--cols-10 { grid-template-columns: 1.6fr repeat(10, 1fr) 1.3fr; }
 .fm-footer__grid--cols-11 { grid-template-columns: 1.6fr repeat(11, 1fr) 1.3fr; }
 .fm-footer__grid--cols-12 { grid-template-columns: 1.6fr repeat(12, 1fr) 1.3fr; }
-body.fm-store #latest-arrivals { --arrivals-bg: url('/photos/1/Banner/banner-08.jpg'); }
+body.fm-store #latest-arrivals { --arrivals-bg: url('/storage/photos/1/perfume/noir-oud.jpg'); }
 
 
 

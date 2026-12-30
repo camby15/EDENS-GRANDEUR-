@@ -20,7 +20,7 @@ class WishlistController extends Controller
             request()->session()->flash('error','Invalid Products');
             return back();
         }        
-        $product = Product::where('slug', $request->slug)->first();
+        $product = Product::where('slug', $request->slug)->where('status', 'active')->first();
         // return $product;
         if (empty($product)) {
             request()->session()->flash('error','Invalid Products');
