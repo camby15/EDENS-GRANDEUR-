@@ -39,11 +39,13 @@
         <div class="row">
             @php
             $category_lists = $category_lists ?? DB::table('categories')->where('status','active')->where('is_parent',1)->orderBy('title')->get();
+            $categoryCount = collect($category_lists)->where('is_parent', 1)->count();
+            $categoryCol = $categoryCount <= 1 ? 'col-lg-6 col-md-8 col-12' : 'col-lg-3 col-md-6 col-12';
             @endphp
             @if($category_lists)
                 @foreach($category_lists as $cat)
                     @if($cat->is_parent==1)
-                        <div class="col-lg-3 col-md-6 col-12">
+                        <div class="{{ $categoryCol }}">
                             <a class="single-banner" href="{{ route('product-cat', $cat->slug) }}">
                                 <span class="banner-media">
                                     @if($cat->photo)
@@ -131,7 +133,7 @@
                             </span>
                             <div class="content">
                                 <p>{{ $data->cat_info['title'] ?? '' }}</p>
-                                <h3>{{$data->title}} <br>Up to<span> {{$data->discount}}%</span></h3>
+                                <h3>{{$data->title}}@if($data->discount > 0) <br>Up to<span> {{$data->discount}}%</span>@endif</h3>
                                 <a href="{{route('product-detail',$data->slug)}}">Shop Now</a>
                             </div>
                         </div>

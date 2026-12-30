@@ -23,7 +23,7 @@ class CartController extends Controller
             request()->session()->flash('error','Invalid Products');
             return back();
         }        
-        $product = Product::where('slug', $request->slug)->first();
+        $product = Product::where('slug', $request->slug)->where('status', 'active')->first();
         // return $product;
         if (empty($product)) {
             request()->session()->flash('error','Invalid Products');
@@ -64,7 +64,11 @@ class CartController extends Controller
         // dd($request->quant[1]);
 
 
-        $product = Product::where('slug', $request->slug)->first();
+        $product = Product::where('slug', $request->slug)->where('status', 'active')->first();
+        if (empty($product)) {
+            request()->session()->flash('error','Invalid Products');
+            return back();
+        }
         if($product->stock <$request->quant[1]){
             return back()->with('error','Out of stock, You can add other products.');
         }
